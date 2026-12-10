@@ -18,7 +18,7 @@
 ### 👋 About Me
 
 - 🌱 I'm a **newbie developer** learning programming fundamentals with **C** and building practical **Windows Automation** tools.
-- ✨ Big fan of **vibe-coding** — turning real-life annoyances into working desktop apps by iterating, testing, breaking things, and fixing them step by step.
+- ✨ Big fan of **vibe-coding** - turning real-life annoyances into working desktop apps by iterating, testing, breaking things, and fixing them step by step.
 - 🛠️ Currently exploring **Win32 API**, **Python GUI apps**, and **Discord Bot remote controllers**.
 - 💬 Always down to learn new tricks, debug weird bugs, and make my PC do the boring stuff for me.
 
